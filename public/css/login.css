@@ -1,0 +1,16 @@
+@charset "UTF-8";
+body{
+    background-color: rgb(226, 192, 133);
+    font-family: var(--font-sans);
+
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50%;
+    width: 70%;
+    background-color:aliceblue;
+    
+
+}
